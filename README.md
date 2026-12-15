@@ -1,18 +1,16 @@
-# Lumen
-
 ![Lumen 知野 brand banner with an illuminated knowledge map](docs/brand/lumen-banner-1140x200.png)
+
+# Lumen
 
 Lumen is an AI-native knowledge workspace for turning sources into reviewed claims, citations, wiki updates, and an evolving understanding map. It pairs the original Lumen product shell with a local Node backend that owns the workflow directly in this codebase.
 
 ## Demo
 
-### Demo video
+Follow a question about AI self-awareness from the Atlas to the Wiki, then add a paper and see how the map’s coverage changes. The source inbox shows where new material fits.
 
-The demo video follows a question about AI self-awareness from the Atlas to the Wiki, adds a paper, and shows how the map's coverage changes. It also shows how the source inbox suggests where new material fits.
+[![Frame from the prototype walkthrough showing the AI self-awareness map](docs/demo/prototype-walkthrough.jpg)](https://elaineyxu.github.io/Lumen/)
 
-[![Frame from the prototype walkthrough showing the AI self-awareness map](docs/demo/prototype-walkthrough.jpg)](https://github.com/elaineyxu/Lumen/releases/download/prototype-demo/lumen-demo.mp4)
-
-[Download the demo video (MP4, 120 MB)](https://github.com/elaineyxu/Lumen/releases/download/prototype-demo/lumen-demo.mp4)
+[Watch the video](https://elaineyxu.github.io/Lumen/)
 
 ### Explore a question in the Understanding Map
 
