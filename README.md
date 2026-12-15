@@ -31,14 +31,11 @@ The prototype’s source picker shows where readers can bring in material such a
 
 ![Add Source dialog with options for links, papers, and notes](docs/demo/04-add-source-picker.jpg)
 
-<details>
-<summary>See the workspace overview</summary>
+### Workspace overview
 
 The prototype home page shows recent maps, the number of sources and concepts, and open questions across the workspace.
 
 ![Workspace overview with recent maps and open questions](docs/demo/05-workspace-overview.jpg)
-
-</details>
 
 ### Try it locally
 
