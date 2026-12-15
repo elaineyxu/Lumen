@@ -14,13 +14,9 @@ The demo video follows a question about AI self-awareness from the Atlas to the 
 
 [Download the demo video (MP4, 120 MB)](https://github.com/elaineyxu/Lumen/releases/download/prototype-demo/lumen-demo.mp4)
 
-### Screenshots
-
-These prototype screenshots use a sample workspace about learning and memory. It shows how a source connects to a cited wiki article and a map of related concepts.
-
 ### Explore a question in the Understanding Map
 
-The map starts with “How does the brain turn experience into memory?” It groups concepts such as the hippocampus and memory systems. The side panel shows the sample map’s progress and points to gaps to explore next.
+In the learning and memory example, the map starts with “How does the brain turn experience into memory?” It groups concepts such as the hippocampus and memory systems. The side panel shows the sample map’s progress and points to gaps to explore next.
 
 ![Understanding Map showing relationships between concepts in learning and memory](docs/demo/02-map-learning-memory.jpg)
 
