@@ -1,25 +1,62 @@
 # Lumen
 
+![Lumen 知野 brand banner with an illuminated knowledge map](docs/brand/lumen-banner-1140x200.png)
+
 Lumen is an AI-native knowledge workspace for turning sources into reviewed claims, citations, wiki updates, and an evolving understanding map. It pairs the original Lumen product shell with a local Node backend that owns the workflow directly in this codebase.
 
-Run:
+## Demo
+
+### Demo video
+
+The demo video follows a question about AI self-awareness from the Atlas to the Wiki, adds a paper, and shows how the map's coverage changes. It also shows how the source inbox suggests where new material fits.
+
+[![Frame from the prototype walkthrough showing the AI self-awareness map](docs/demo/prototype-walkthrough.jpg)](https://github.com/elaineyxu/Lumen/releases/download/prototype-demo/lumen-demo.mp4)
+
+[Download the demo video (MP4, 120 MB)](https://github.com/elaineyxu/Lumen/releases/download/prototype-demo/lumen-demo.mp4)
+
+### Screenshots
+
+These prototype screenshots use a sample workspace about learning and memory. It shows how a source connects to a cited wiki article and a map of related concepts.
+
+### Explore a question in the Understanding Map
+
+The map starts with “How does the brain turn experience into memory?” It groups concepts such as the hippocampus and memory systems. The side panel shows the sample map’s progress and points to gaps to explore next.
+
+![Understanding Map showing relationships between concepts in learning and memory](docs/demo/02-map-learning-memory.jpg)
+
+### Read a synthesis and trace it back to a source
+
+| Wiki | Sources |
+| --- | --- |
+| The article on the neural basis of learning and memory brings findings together and places citations next to the claims they support. | The voice memo “Memory Is a Reconstruction” links back to the wiki articles it informed and shows which concepts it touches in the map. |
+| ![Wiki article on the neural basis of learning and memory with citations](docs/demo/01-wiki-neuroscience.jpg) | ![Source detail showing related wiki articles and map concepts](docs/demo/03-sources-evidence-chain.jpg) |
+
+### Add material to the workspace
+
+The prototype’s source picker shows where readers can bring in material such as links, papers, or personal notes. In the current app, compiling a source presents proposed claims, citations, and wiki and map updates for review before they are applied.
+
+![Add Source dialog with options for links, papers, and notes](docs/demo/04-add-source-picker.jpg)
+
+<details>
+<summary>See the workspace overview</summary>
+
+The prototype home page shows recent maps, the number of sources and concepts, and open questions across the workspace.
+
+![Workspace overview with recent maps and open questions](docs/demo/05-workspace-overview.jpg)
+
+</details>
+
+### Try it locally
+
+From the repository root, with Node.js installed:
 
 ```bash
-cd lumen-mvp
 node server/index.js
 ```
 
-Then open:
+Open [the guided demo](http://127.0.0.1:8787/?onboarding=1). Explore its map, wiki articles, and sources without an API key. To compile a new source or generate a new map, follow [LLM Setup](#llm-setup).
 
-```text
-http://127.0.0.1:8787
-```
-
-The formal workspace starts empty. For the guided onboarding/demo seed, open:
-
-```text
-http://127.0.0.1:8787?onboarding=1
-```
+Open [the workspace](http://127.0.0.1:8787/) to start with an empty workspace.
 
 What Lumen includes:
 
@@ -28,7 +65,6 @@ What Lumen includes:
 - One onboarding/demo seed is available through `?onboarding=1` or `?demo=1`.
 - Original Add Source modal, connected to the backend through `window.LumenWorkflow.compileSource(...)`.
 - Internal workflow modules in `server/workflow/`: input, parser, chunking, extraction, source linking, wiki generation, map updating, AI review, and confirmed database persistence.
-- Mock compiler available only for explicit test/demo requests.
 - Local backend in `server/`, with workspace, inbox, map, settings, compile, review/apply, and knowledge database APIs.
 - `lumen.compile.v1` output schema validation.
 - Review preview inside the original compile result modal.
@@ -37,16 +73,6 @@ What Lumen includes:
 - Map illumination after accepting the compile result, persisted in `.data/app-state.json`.
 - Accepted workflow artifacts are persisted in `.data/knowledge-db.json`; pending proposals stay in compile runs until the user confirms.
 - Quick Capture, Inbox digest/dismiss, Create Map, Settings save, and Add Source apply actions are connected to `/api/*`.
-
-Suggested demo path:
-
-1. Open Source.
-2. Click `Add a source`.
-3. Click `编纂当前资料`.
-4. Review claims, citations, concepts, and wiki patch.
-5. Click the map button to accept.
-6. Show the Understanding Map nodes brightening.
-7. Open Wiki/Sources to show the same original product system.
 
 ## AI Workflow
 
