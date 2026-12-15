@@ -2,6 +2,57 @@
 
 # Lumen
 
+[简体中文](#简体中文) · [English](#english) · [Preview Release](https://github.com/elaineyxu/Lumen/releases/tag/v0.1.0-preview.1)
+
+## 简体中文
+
+Lumen 知野是一个 AI 知识工作区。把论文、链接和笔记整理成带引用的 Wiki，再用理解图谱看清概念之间的关系，以及哪些问题还缺证据。
+
+### 使用演示
+
+视频从「AI 有自我意识吗？」出发，展示怎样从理解图谱进入 Wiki、加入一篇论文，再回到图谱看覆盖范围的变化。
+
+[![Lumen 演示视频封面，展示 AI 自我意识图谱](docs/demo/prototype-walkthrough.jpg)](https://elaineyxu.github.io/Lumen/)
+
+[在线播放（中文字幕）](https://elaineyxu.github.io/Lumen/)
+
+### 用图谱探索问题
+
+「学习与记忆」示例从「大脑如何把经验转化为记忆？」出发，把海马体、记忆系统等概念放在一张图上。右侧显示已覆盖的概念和下一步可以探索的问题。
+
+![学习与记忆的理解图谱](docs/demo/02-map-learning-memory.jpg)
+
+### 从 Wiki 回到证据
+
+| 百科 | 来源 |
+| --- | --- |
+| 「学习与记忆的神经基础」把多份资料整合成一篇文章，并在相关论点旁标出引用。 | 从语音备忘「记忆是一种重建」可以回到引用它的条目，也能看到它关联的图谱概念。 |
+| ![带引用的 Wiki 条目](docs/demo/01-wiki-neuroscience.jpg) | ![来源详情及其关联的条目和图谱概念](docs/demo/03-sources-evidence-chain.jpg) |
+
+### 添加资料
+
+添加来源后，Lumen 会提出论点、引用、Wiki 修订和图谱更新，确认后才应用到工作区。
+
+![添加资料的来源类型选择](docs/demo/04-add-source-picker.jpg)
+
+### 工作区概览
+
+首页显示最近的图谱、资料与概念数量，以及还没有解决的问题。
+
+![工作区首页的最近图谱和统计](docs/demo/05-workspace-overview.jpg)
+
+### 本地体验
+
+这是早期预览版。安装 Node.js 18 或更高版本，从 [Preview Release](https://github.com/elaineyxu/Lumen/releases/tag/v0.1.0-preview.1) 下载源码包并解压，在项目目录运行：
+
+```bash
+node server/index.js
+```
+
+打开[引导演示](http://127.0.0.1:8787/?onboarding=1)，可免 API key 浏览示例图谱、Wiki 和来源。浏览器需要联网加载前端依赖。要编纂新资料或生成新图谱，按 [LLM 配置](#llm-setup) 设置自己的 API key。数据保存在本机；这是单机预览版。
+
+## English
+
 Lumen is an AI-native knowledge workspace for turning sources into reviewed claims, citations, wiki updates, and an evolving understanding map. It pairs the original Lumen product shell with a local Node backend that owns the workflow directly in this codebase.
 
 ## Demo
@@ -39,13 +90,13 @@ The prototype home page shows recent maps, the number of sources and concepts, a
 
 ### Try it locally
 
-From the repository root, with Node.js installed:
+This is an early, single-user preview. Download and unzip the source package from the [Preview Release](https://github.com/elaineyxu/Lumen/releases/tag/v0.1.0-preview.1). With Node.js 18 or later, run this from the extracted project directory:
 
 ```bash
 node server/index.js
 ```
 
-Open [the guided demo](http://127.0.0.1:8787/?onboarding=1). Explore its map, wiki articles, and sources without an API key. To compile a new source or generate a new map, follow [LLM Setup](#llm-setup).
+Open [the guided demo](http://127.0.0.1:8787/?onboarding=1). Explore its map, wiki articles, and sources without an API key. The browser needs internet access to load the frontend dependencies. To compile a new source or generate a new map, follow [LLM Setup](#llm-setup).
 
 Open [the workspace](http://127.0.0.1:8787/) to start with an empty workspace.
 
